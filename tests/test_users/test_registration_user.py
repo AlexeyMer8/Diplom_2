@@ -40,4 +40,4 @@ class TestCreateUser:
     def test_create_user_fail_login_or_password(self, payload, user_registration_methods):
         user_data, status_code, sent_data = user_registration_methods.create_user(payload)
 
-        assert isinstance(user_data, dict) and status_code == 403 and user_data.get("message") == "Email, password and name are required fields", f'status_code: {status_code}, response {courier_data}'
+        assert isinstance(user_data, dict) and status_code == 403 and user_data.get("message") == "Email, password and name are required fields", f'status_code: {status_code}, response {user_data}'
