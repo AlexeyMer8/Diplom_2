@@ -1,0 +1,6 @@
+BASE_URL = 'https://qa-stellarburgers.education-services.ru/'
+CREATE_USER_URL = 'api/auth/register'
+LOGIN_USER_URL = 'api/auth/login'
+LOGOUT_USER_URL = 'api/auth/logout'
+AUTH_USER_URL = 'api/auth/user'
+ORDER_URL = 'api/orders'
